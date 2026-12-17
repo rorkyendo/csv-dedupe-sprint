@@ -31,6 +31,8 @@ for (const file of readdirSync('/input')) {
 
 assert 1 <= len(ENTRY) <= 1000, len(ENTRY)
 assert ENTRY.strip()
+assert ENTRY.startswith("// main.mjs")
+assert "/input/" in ENTRY and "/output/" in ENTRY
 
 with open("/output/entry.txt", "w", encoding="utf-8") as fh:
     fh.write(ENTRY)
